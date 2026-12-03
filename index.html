@@ -3,13 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mensaje de audio</title>
+  <title>Audio</title>
   <style>
     body {
       margin: 0;
       min-height: 100vh;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
       background-color: #121212;
@@ -19,42 +18,17 @@
       box-sizing: border-box;
       text-align: center;
     }
-    .card {
-      background: #1e1e1e;
-      padding: 32px 24px;
-      border-radius: 16px;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
-      width: 100%;
-      max-width: 380px;
-    }
-    h1 {
-      font-size: 1.25rem;
-      font-weight: 600;
-      margin: 0 0 20px 0;
-    }
-    audio {
-      width: 100%;
-      outline: none;
-    }
-    .fallback {
-      display: inline-block;
-      margin-top: 20px;
-      font-size: 0.85rem;
-      color: #9e9e9e;
+    a {
+      color: #90caf9;
       text-decoration: underline;
     }
   </style>
+  <meta http-equiv="refresh" content="0; url=https://drive.google.com/file/d/1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C/view">
 </head>
 <body>
-  <div class="card">
-    <h1>Escuchar mensaje</h1>
-    <audio controls autoplay playsinline preload="auto">
-      <source src="https://drive.google.com/uc?export=download&id=1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C" type="audio/mp4">
-      Tu navegador no soporta la reproducción de audio.
-    </audio>
-    <a class="fallback" href="https://drive.google.com/uc?export=download&id=1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C">
-      Descargar audio si no se reproduce
-    </a>
-  </div>
+  <p>Redirigiendo al audio... <a href="https://drive.google.com/file/d/1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C/view">Abrir directamente</a></p>
+  <script>
+    window.location.replace("https://drive.google.com/file/d/1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C/view");
+  </script>
 </body>
 </html>
