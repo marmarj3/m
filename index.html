@@ -5,22 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Audio</title>
   <style>
-    html, body {
+    body {
       margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       background-color: #121212;
-      overflow: hidden;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 20px;
+      box-sizing: border-box;
+      text-align: center;
     }
-    iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
+    a {
+      color: #90caf9;
+      text-decoration: underline;
     }
   </style>
+  <meta http-equiv="refresh" content="0; url=https://drive.google.com/uc?export=download&id=1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C">
 </head>
 <body>
-  <iframe src="https://drive.google.com/file/d/1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C/preview" allow="autoplay"></iframe>
+  <p>Descargando audio... <a href="https://drive.google.com/uc?export=download&id=1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C">Pulsa aquí si no empieza</a></p>
+  <script>
+    window.location.replace("https://drive.google.com/uc?export=download&id=1RKisBBcTXCdyUI37zHWPqRaziCsi6O8C");
+  </script>
 </body>
 </html>
