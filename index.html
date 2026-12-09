@@ -9,6 +9,10 @@
   <title>Escuchar mensaje</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont,
                    "Segoe UI", sans-serif;
@@ -19,16 +23,17 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      text-align: center;
+      padding: 20px;
     }
 
     .container {
-      width: 90%;
+      width: 100%;
       max-width: 420px;
-      padding: 30px 20px;
+      padding: 35px 25px;
       background: white;
       border-radius: 18px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      text-align: center;
     }
 
     h1 {
@@ -67,8 +72,8 @@
     const player = document.getElementById("player");
     const status = document.getElementById("status");
 
-    // Evita reutilizar una versión anterior en caché
-    player.src = "./audio_llavero.m4a?v=" + Date.now();
+    player.src =
+      "./audio_llavero.m4a?v=" + Date.now();
 
     player.addEventListener("canplay", function() {
       status.textContent = "Mensaje listo para escuchar";
